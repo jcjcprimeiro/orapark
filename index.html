@@ -4,18 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Ora Park Estacionamentos</title>
-<meta name="claude:search" content="Site institucional e portfólio de uma empresa de estacionamentos e valet em São Paulo, pensado para apresentar a empresa em licitações e propostas comerciais. Mostra fotos da equipe uniformizada, serviços, segmentos atendidos, metodologia de implantação, modelos de contratação, conformidade e seguros, unidades e formulário de contato. Visual corporativo em azul, vermelho, amarelo e preto, como um site de empresa de facilities.">
+<meta name="claude:search" content="Site institucional e portfólio de uma empresa de estacionamentos e valet em São Paulo, pensado para apresentar a empresa em licitações e propostas comerciais. Mostra fotos de estacionamentos, ilustrações vetoriais, serviços, segmentos atendidos, metodologia de implantação, modelos de contratação, conformidade e seguros, unidades e formulário de contato. Visual corporativo em azul-escuro predominante, azul-claro e detalhes em vermelho, como um site de empresa de facilities.">
 <link rel="icon" href="logo/ora-park-logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..112,600..800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 /* VOICE: corporativo, sólido e confiável, como uma empresa de facilities que disputa contratos públicos e privados
    IDEA: o caderno técnico de uma proposta de licitação, transformado em site: fatos, capacidade, método e conformidade
-   PICTURE: fotos reais da equipe uniformizada (geradas para demonstração) e as faixas inclinadas da logo como grafismo
+   PICTURE: fotos de estacionamento sem pessoas (geradas para demonstração), ilustrações vetoriais e faixas itálicas
    COLOUR and TYPE: azul Ora dominante, preto de apoio, vermelho nos botões, amarelo só nas faixas; Archivo nos títulos, Inter no texto
    LAYOUT: barra de contato, cabeçalho fixo, hero com foto, segmentos, empresa, serviços, valet, licitações, método, contratação, equipe, social, unidades, carreiras, contato */
 :root{color-scheme:light dark;
---blue:#1E8FD0;--blue-d:#126DA6;--navy:#0E2A44;--red:#E3242B;--red-d:#C51C22;--yel:#F6C928;--blk:#141414;
+--blue:#2AA3E6;--blue-d:#1786C6;--navy:#0B2545;--navy2:#13335C;--sky:light-dark(#EAF6FD,#0F2236);--red:#E3242B;--red-d:#C51C22;--yel:#F6C928;--blk:#141414;
 --bg:light-dark(#ffffff,#0F1216);--ink:light-dark(#141414,#EDF1F5);--mut:light-dark(#4F5866,#A7B0BC);
 --soft:light-dark(#F2F6FA,#161A20);--line:light-dark(#DFE5EC,#262C35);--card:light-dark(#ffffff,#151920)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -32,16 +32,17 @@ h2{font-size:clamp(30px,3.8vw,48px)}
 h3{font-size:20px;font-weight:700;font-stretch:104%}
 .lead{font-size:clamp(17px,1.5vw,19px);color:var(--mut);max-width:62ch}
 .kick{display:inline-flex;align-items:center;gap:10px;font-weight:600;color:var(--blue);margin:0 0 14px;font-size:15px}
-.kick::before{content:"";width:30px;height:12px;background:repeating-linear-gradient(110deg,var(--yel) 0 4px,transparent 4px 9px)}
+.kick::before{content:"";flex:none;width:22px;height:14px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 14'%3E%3Cpath d='M2 2l5 5-5 5M10 2l5 5-5 5' fill='none' stroke='%23000' stroke-width='2.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M18 2l0 0' stroke='%23000'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 14'%3E%3Cpath d='M2 2l5 5-5 5M10 2l5 5-5 5' fill='none' stroke='%23000' stroke-width='2.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat}
+.kick{text-transform:uppercase;letter-spacing:.08em;font-size:13px;font-weight:700}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border-radius:12px;font:600 16px/1 'Inter',sans-serif;text-decoration:none;border:0;cursor:pointer;transition:transform .15s,background .15s}
 .btn:hover{transform:translateY(-1px)}
-a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
-.b-red{background:var(--red);color:#fff}.b-red:hover{background:var(--red-d)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.b-red{background:var(--blue);color:#fff}.b-red:hover{background:var(--blue-d)}.b-alert{background:var(--red);color:#fff}
 .b-blue{background:var(--blue);color:#fff}.b-blue:hover{background:var(--blue-d)}
 .b-line{background:transparent;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}
 .tbd{display:inline-block;background:light-dark(#FFF4CC,#3a3010);color:light-dark(#6b4e00,#FFD866);border:1px dashed #d9a400;border-radius:6px;padding:0 6px;font-size:.85em;font-weight:600;white-space:nowrap}
 /* top bar + header */
-.topbar{background:var(--blk);color:#C9D0D9;font-size:14px}
+.topbar{background:#071A33;color:#C9D0D9;font-size:14px}
 .topbar .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:8px max(5vw,16px);max-width:calc(1240px + 10vw)}
 .topbar a{text-decoration:none;color:#fff}
 .hd{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
@@ -56,32 +57,49 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .burger span::before{position:absolute;top:-6px}.burger span::after{position:absolute;top:6px}
 /* hero */
 .hero{position:relative;min-height:min(86vh,760px);display:grid;align-items:end;color:#fff;background:#0b1520}
-.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 40%}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,20,34,.92) 0%,rgba(8,20,34,.72) 38%,rgba(8,20,34,.12) 72%),linear-gradient(0deg,rgba(8,20,34,.75),transparent 45%)}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,37,69,.94) 0%,rgba(11,37,69,.78) 40%,rgba(11,37,69,.2) 75%),linear-gradient(0deg,rgba(11,37,69,.7),transparent 45%)}
 .hero .wrap{position:relative;z-index:1;width:100%;padding:clamp(56px,8vw,110px) max(5vw,16px) clamp(36px,5vw,56px);max-width:calc(1240px + 10vw)}
 .hero .kick{color:#fff}
 .hero h1{max-width:17ch}
 .hero .lead{color:rgba(255,255,255,.86)}
 .hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 40px}
-.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:rgba(255,255,255,.18);border-radius:16px;overflow:hidden;max-width:920px;backdrop-filter:blur(8px)}
-.facts div{background:rgba(8,20,34,.55);padding:18px 20px}
-.facts b{display:block;font:800 clamp(26px,3vw,36px)/1.05 'Archivo',sans-serif;font-stretch:110%}
-.facts span{font-size:14px;color:#C9D3DE}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;max-width:1040px;margin:0 auto}
+.facts div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(10px);border-radius:999px;padding:16px 18px;text-align:center}
+.facts b{display:block;font:800 clamp(26px,3vw,38px)/1.05 'Inter',sans-serif;letter-spacing:-.02em}
+.facts span{font-size:14px;color:#D6E4F2}
 .ai-note{position:absolute;right:max(5vw,16px);top:16px;z-index:1;font-size:12px;background:rgba(0,0,0,.45);color:#E5EAF0;padding:4px 10px;border-radius:999px}
 /* segments */
-.seg{background:var(--blue);color:#fff;padding:22px max(5vw,16px)}
-.seg .wrap{display:flex;gap:10px 26px;flex-wrap:wrap;align-items:center;justify-content:center;font-weight:600;font-size:15px}
-.seg span{display:inline-flex;align-items:center;gap:8px}.seg span::before{content:"";width:8px;height:14px;background:var(--yel);transform:skewX(-20deg)}
+.seg{background:var(--navy);color:#fff;padding:clamp(28px,4vw,44px) max(5vw,16px)}
+.seg h2{font:600 15px 'Inter',sans-serif;color:#9CC8EA;text-align:center;margin:0 0 18px;letter-spacing:0}
+.seg .wrap{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.seg .s{display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:12px 14px;font:600 15px/1.25 'Inter',sans-serif}
+.seg .s i{flex:none;width:38px;height:38px;border-radius:10px;background:var(--blue);display:grid;place-items:center}
+.seg svg{width:22px;height:22px}
 /* about */
 .about .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(32px,5vw,80px);align-items:start}
-.mvv{display:grid;gap:14px}
-.mvv article{background:var(--soft);border-radius:18px;padding:22px 24px;border-left:5px solid var(--blue)}
-.mvv article:nth-child(2){border-color:var(--red)}.mvv article:nth-child(3){border-color:var(--yel)}
-.mvv p{margin:8px 0 0;color:var(--mut)}
-.time{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:30px}
-.time div{border-top:3px solid var(--blk);padding-top:12px}
-.time b{font:800 26px/1.1 'Archivo',sans-serif;font-stretch:110%;display:block}
-.time span{font-size:15px;color:var(--mut)}
+.mvv{display:grid;gap:14px;position:relative}.mvv h3{font-size:22px}
+.mvv article{opacity:0;transform:translateX(24px);position:relative;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px 22px 84px;box-shadow:0 10px 30px rgba(11,37,69,.06);transition:transform .25s,box-shadow .25s}
+.mvv.in article{opacity:1;transform:none;transition:opacity .6s,transform .6s,box-shadow .25s}.mvv.in article:nth-child(2){transition-delay:.15s}.mvv.in article:nth-child(3){transition-delay:.3s}
+.mvv.in article:hover{transform:translateY(-3px);box-shadow:0 18px 40px rgba(11,37,69,.12)}
+.mvv article .mi svg{width:24px;height:24px}.mvv article .mi{position:absolute;left:22px;top:22px;width:44px;height:44px;border-radius:12px;background:var(--navy);color:var(--yel);display:grid;place-items:center}
+.mvv article::after{content:"";position:absolute;left:24px;right:24px;bottom:0;height:3px;border-radius:3px;background:var(--yel);transform:scaleX(.18);transform-origin:left;transition:transform .5s}
+.mvv article:hover::after,.mvv.in article::after{transform:scaleX(1)}
+.mvv.in article:nth-child(2)::after{transition-delay:.15s}.mvv.in article:nth-child(3)::after{transition-delay:.3s}
+.mvv p{margin:6px 0 0;color:var(--mut)}
+.time{grid-column:1/-1;position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,40px);margin-top:clamp(20px,3vw,36px);padding-top:44px}
+.time div{padding-right:12px}
+.time div:last-child::before{border-color:var(--red);box-shadow:0 0 0 5px light-dark(#FDE3E4,#3a1416);animation:pulse 2.2s 1.6s infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 5px light-dark(#FDE3E4,#3a1416)}50%{box-shadow:0 0 0 12px light-dark(rgba(227,36,43,.08),rgba(227,36,43,.15))}}
+.time::before{content:"";position:absolute;left:8px;right:8px;top:9px;height:4px;border-radius:4px;background:var(--line)}
+.time::after{content:"";position:absolute;left:8px;right:8px;top:9px;height:4px;border-radius:4px;background:linear-gradient(90deg,var(--navy),var(--blue));transform:scaleX(0);transform-origin:left;transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.time.in::after{transform:scaleX(1)}
+.time div{position:relative}
+.time div::before{content:"";position:absolute;top:-44px;left:0;width:22px;height:22px;border-radius:50%;background:var(--bg);border:4px solid var(--blue);box-shadow:0 0 0 5px light-dark(#E3F2FC,#132a40);opacity:0;transform:scale(.4);transition:all .5s}
+.time.in div::before{opacity:1;transform:none}.time.in div:nth-child(2)::before{transition-delay:.5s}.time.in div:nth-child(3)::before{transition-delay:1s}
+.time b{font:800 clamp(30px,3.4vw,44px)/1.1 'Inter',sans-serif;letter-spacing:-.02em;display:block;color:var(--navy)}
+:root[data-theme=dark] .time b{color:#fff}
+.time span{font-size:16px;color:var(--mut);display:block;margin-top:6px;max-width:32ch}
 /* services */
 .svc{background:var(--soft)}
 .head2{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:32px}
@@ -90,7 +108,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .sv{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px;display:flex;flex-direction:column;gap:10px;transition:border-color .2s,box-shadow .2s}
 .sv:hover{border-color:var(--blue);box-shadow:0 16px 36px rgba(30,143,208,.12)}
 .ico{width:50px;height:50px;border-radius:14px;background:var(--blue);color:#fff;display:grid;place-items:center}
-.sv:nth-child(3n+2) .ico{background:var(--red)}.sv:nth-child(3n) .ico{background:var(--blk)}
+.sv:nth-child(3n+2) .ico{background:var(--navy)}.sv:nth-child(3n) .ico{background:var(--navy2)}
 .sv p{margin:0;color:var(--mut)}
 .sv details{margin-top:auto;border-top:1px solid var(--line);padding-top:8px}
 .sv summary{cursor:pointer;font-weight:600;color:var(--blue);min-height:44px;display:flex;align-items:center;list-style:none}
@@ -99,39 +117,41 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .sv details[open] summary::after{content:"–"}
 .sv details ul{margin:4px 0 6px;padding-left:18px;color:var(--mut);font-size:15px}
 /* valet */
-.valet{background:var(--blk);color:#fff}
+.valet{background:linear-gradient(160deg,var(--sky) 0%,light-dark(#D3ECFB,#10304f) 100%);color:var(--ink)}
+.valet h2{color:light-dark(var(--navy),#fff)}
+.valet .kick{color:var(--blue-d)}
+.illu{position:relative;border-radius:28px;overflow:hidden;background:var(--navy);aspect-ratio:7/5}
+.illu svg{width:100%;height:100%;display:block}
 .valet .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center}
 .photo{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:16/10;background:#222}
 .photo img{width:100%;height:100%;object-fit:cover}
 .photo small{position:absolute;left:12px;bottom:12px;font-size:12px;background:rgba(0,0,0,.55);color:#E5EAF0;padding:3px 9px;border-radius:999px}
-.valet .lead{color:#C3CBD5}
+.valet .lead{color:var(--mut)}
 .chk{list-style:none;margin:22px 0 28px;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 18px}
 .chk li{position:relative;padding-left:30px;font-size:15px}
-.chk li::before{content:"";position:absolute;left:0;top:3px;width:20px;height:20px;border-radius:50%;background:var(--yel) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.5l3 3 7-7' fill='none' stroke='%23141414' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat}
+.chk li::before{content:"";position:absolute;left:0;top:3px;width:20px;height:20px;border-radius:50%;background:var(--blue) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.5l3 3 7-7' fill='none' stroke='%23ffffff' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat}
 /* public */
 .pub .wrap>.lead{margin-bottom:34px}
 .pillars{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
 .pillars article{border:1px solid var(--line);border-radius:20px;padding:24px;background:var(--card)}
 .pillars b{display:block;font:800 15px 'Inter',sans-serif;color:var(--blue);margin-bottom:10px}
 .pillars p{margin:8px 0 0;color:var(--mut);font-size:15px}
-.docs{margin-top:22px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:24px;background:var(--navy);color:#fff;border-radius:24px;padding:clamp(24px,3.5vw,44px);align-items:center}
-.docs .lead{color:#C4D2E0}
-.docs ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.docs li{background:rgba(255,255,255,.07);border-radius:12px;padding:12px 14px;font-size:15px}
-.docs li .tbd{margin-top:4px}
 /* method */
 .method{background:var(--soft)}
 .steps{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;counter-reset:s}
 .steps li{position:relative;background:var(--card);border-radius:18px;padding:22px 20px 24px;border:1px solid var(--line)}
-.steps li::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:38px;height:38px;border-radius:10px;background:var(--blue);color:#fff;font:800 18px 'Archivo',sans-serif;margin-bottom:14px}
-.steps li:last-child::before{background:var(--red)}
+.steps li{padding-top:26px;transition:opacity .6s,transform .6s,border-color .2s}.steps li:hover{border-color:var(--blue)}
+.sti{display:grid;place-items:center;width:76px;height:76px;border-radius:22px;background:linear-gradient(150deg,var(--navy),var(--navy2));color:#7CC6F0;margin-bottom:16px;position:relative}
+.sti svg{width:46px;height:46px}
+.steps li:not(:last-child)::after{content:"";position:absolute;top:62px;right:-14px;width:14px;height:2px;background:var(--blue)}
+.steps li:nth-child(2){transition-delay:.1s}.steps li:nth-child(3){transition-delay:.2s}.steps li:nth-child(4){transition-delay:.3s}.steps li:nth-child(5){transition-delay:.4s}
 .steps p{margin:6px 0 0;color:var(--mut);font-size:15px}
 /* models */
 .scroll{overflow-x:auto}
 table{width:100%;border-collapse:collapse;background:var(--card);border-radius:18px;overflow:hidden;border:1px solid var(--line)}
 th,td{text-align:left;padding:16px 18px;border-bottom:1px solid var(--line);vertical-align:top;font-size:15px}
-thead th{background:var(--blk);color:#fff;font-size:15px}
-thead th:nth-child(2){background:var(--blue)}thead th:nth-child(3){background:var(--blue-d)}thead th:nth-child(4){background:var(--red)}thead th:nth-child(5){background:#2B3038}
+thead th{background:var(--navy);color:#fff;font-size:15px}
+thead th:nth-child(2){background:var(--blue-d)}thead th:nth-child(3){background:#1F5F99}thead th:nth-child(4){background:var(--navy2)}thead th:nth-child(5){background:var(--navy)}
 td:first-child{font-weight:600;width:18%}
 .extra{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:20px}
 .extra article{border-radius:20px;padding:26px;background:var(--soft)}
@@ -139,15 +159,15 @@ td:first-child{font-weight:600;width:18%}
 .extra .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
 .extra .row span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:600}
 /* team */
-.team{background:var(--blue);color:#fff}
+.team{background:var(--navy);color:#fff}
 .team .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(32px,5vw,72px);align-items:center}
-.team .lead{color:rgba(255,255,255,.9)}
+.team .lead{color:#C4D2E0}
 .tlist{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:12px}
-.tlist li{background:rgba(255,255,255,.12);border-radius:14px;padding:14px 16px}
+.tlist li{background:rgba(255,255,255,.07);border-left:4px solid var(--blue);border-radius:14px;padding:14px 16px}
 .tlist b{display:block}
 /* social */
 .social .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px)}
-.social blockquote{margin:0;font:700 clamp(22px,2.4vw,30px)/1.3 'Archivo',sans-serif;font-stretch:104%;border-left:6px solid var(--red);padding-left:22px}
+.social blockquote{margin:0;font:700 clamp(22px,2.4vw,30px)/1.3 'Archivo',sans-serif;font-stretch:104%;border-left:6px solid var(--navy);padding-left:22px}
 /* units */
 .units{background:var(--soft)}
 .units .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(32px,5vw,64px);align-items:center}
@@ -157,8 +177,8 @@ td:first-child{font-weight:600;width:18%}
 .search input{flex:1 1 220px}
 .msg{font-size:14px;color:var(--mut);margin-top:10px;min-height:1.5em}
 /* careers */
-.jobs .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;background:var(--blk);color:#fff;border-radius:28px;padding:clamp(28px,4vw,52px)}
-.jobs .lead{color:#C3CBD5;margin-bottom:0}
+.jobs .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;background:var(--navy);color:#fff;border-radius:28px;padding:clamp(28px,4vw,52px)}
+.jobs .lead{color:#C4D2E0;margin-bottom:0}
 /* contact */
 .ct .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,5vw,72px)}
 .info{display:grid;gap:16px;margin-top:26px}
@@ -171,8 +191,8 @@ textarea{min-height:130px;resize:vertical}
 .fmsg{grid-column:1/-1;margin:0;font-size:15px;min-height:1.5em}
 .fmsg.ok{color:light-dark(#0b6b3a,#6fe0a3)}.fmsg.err{color:var(--red)}
 /* footer */
-.stripes{height:12px;background:repeating-linear-gradient(110deg,var(--blue) 0 70px,#fff 70px 74px,var(--yel) 74px 86px,#fff 86px 90px)}
-.ft{background:var(--blk);color:#BFC7D1}
+.stripes{height:18px;background:var(--navy) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='18' shape-rendering='geometricPrecision'%3E%3Cpath d='M14 0h30l-14 18H0z' fill='%232AA3E6'/%3E%3Cpath d='M50 0h8L44 18h-8z' fill='%23ffffff'/%3E%3C/svg%3E") 0 0/64px 18px repeat-x}
+.ft{background:#071A33;color:#BFC7D1}
 .ft .wrap{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:32px}
 .ft .logo{display:inline-block}.ft .logo svg{height:84px}
 .ft h3{color:#fff;font-size:16px;margin-bottom:10px;font-family:'Inter',sans-serif}
@@ -181,11 +201,11 @@ textarea{min-height:130px;resize:vertical}
 .legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);padding-top:20px;font-size:14px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 /* reveal */
 .rv{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}.rv.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}}
-@media(max-width:1100px){.menu{display:none}.burger{display:block}.menu.open{display:flex;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;background:var(--bg);border-bottom:1px solid var(--line);padding:10px max(5vw,16px) 18px}.menu.open .btn{margin:8px 0 0}
+@media (prefers-reduced-motion:reduce){.rv,.mvv article{opacity:1;transform:none}}
+@media(max-width:1100px){.seg .wrap{grid-template-columns:repeat(3,minmax(0,1fr))}.menu{display:none}.burger{display:block}.menu.open{display:flex;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;background:var(--bg);border-bottom:1px solid var(--line);padding:10px max(5vw,16px) 18px}.menu.open .btn{margin:8px 0 0}
 .pillars{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:repeat(3,minmax(0,1fr))}.ft .wrap{grid-template-columns:1fr 1fr}}
-@media(max-width:860px){.about .wrap,.valet .wrap,.team .wrap,.social .wrap,.units .wrap,.ct .wrap,.docs{grid-template-columns:1fr}.grid3{grid-template-columns:repeat(2,minmax(0,1fr))}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.extra{grid-template-columns:1fr}}
-@media(max-width:600px){.grid3,.pillars,.steps,.chk,.docs ul,.time{grid-template-columns:1fr}form{grid-template-columns:1fr}.logo svg{height:46px}.ft .wrap{grid-template-columns:1fr}
+@media(max-width:860px){.seg .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.seg .s{font-size:14px;padding:10px 12px}.about .wrap,.valet .wrap,.team .wrap,.social .wrap,.units .wrap,.ct .wrap{grid-template-columns:1fr}.grid3{grid-template-columns:repeat(2,minmax(0,1fr))}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.extra{grid-template-columns:1fr}}
+@media(max-width:600px){.grid3,.pillars,.steps,.chk,.time{grid-template-columns:1fr}.time{padding-top:0;padding-left:38px}.time::before,.time::after{left:9px;right:auto;top:10px;bottom:10px;width:4px;height:auto}.time::after{transform:scaleY(0);transform-origin:top}.time.in::after{transform:scaleY(1)}.time div::before{top:6px;left:-38px}.steps li::after{display:none}form{grid-template-columns:1fr}.logo svg{height:46px}.ft .wrap{grid-template-columns:1fr}
 .hero{min-height:0}.hero::after{background:linear-gradient(0deg,rgba(8,20,34,.95) 30%,rgba(8,20,34,.35))}.hero .wrap{padding-top:180px}
 table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:4px 14px;padding-inline-start:9em;text-align:start;width:auto}.stack td:first-child{padding-inline-start:14px;font-size:17px}.stack td::before{content:attr(data-l);float:inline-start;width:8em;margin-inline-start:-8.6em;white-space:normal;color:var(--mut);font-weight:600}.stack td:empty{display:none}}
 </style>
@@ -222,7 +242,7 @@ table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-bl
 
 <main id="inicio">
 <section class="hero">
- <img src="img/equipe.jpg" alt="Equipe de manobristas da Ora Park uniformizada na entrada de um estacionamento coberto" fetchpriority="high">
+ <img src="img/estacionamento-1.jpg" alt="Estacionamento coberto amplo e iluminado, com vagas demarcadas e pilares sinalizados em azul" fetchpriority="high">
  <span class="ai-note">Imagem ilustrativa</span>
  <div class="wrap">
   <p class="kick">Ora Park Estacionamentos · desde 1995</p>
@@ -233,14 +253,23 @@ table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-bl
    <div role="listitem"><b>1995</b><span>início das operações</span></div>
    <div role="listitem"><b>25</b><span>unidades em São Paulo</span></div>
    <div role="listitem"><b>150 mil</b><span>veículos atendidos por mês</span></div>
-   <div role="listitem"><b>100%</b><span>das unidades seguradas e monitoradas</span></div>
+   <div role="listitem"><b>100%</b><span>unidades com seguro e câmeras</span></div>
   </div>
  </div>
 </section>
 
-<div class="seg" aria-label="Segmentos atendidos"><div class="wrap">
- <span>Shopping centers</span><span>Hospitais</span><span>Universidades</span><span>Edifícios comerciais</span><span>Hotéis e flats</span><span>Bancos</span><span>Clubes e academias</span><span>Restaurantes</span><span>Eventos</span><span>Empreendimentos imobiliários</span>
-</div></div>
+<section class="seg" aria-labelledby="segt"><h2 id="segt">Segmentos atendidos</h2><div class="wrap">
+ <div class="s rv"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 12H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg></i><span>Shopping centers</span></div>
+ <div class="s rv"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4"/><path d="M12 8v8M8 12h8"/></svg></i><span>Hospitais</span></div>
+ <div class="s rv"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2.5 9 2.5 12 0v-5"/><path d="M22 9v6"/></svg></i><span>Universidades</span></div>
+ <div class="s rv"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V4h11v17M15 9h5v12M2 21h20"/><path d="M8 8h3M8 12h3M8 16h3"/></svg></i><span>Edifícios comerciais</span></div>
+ <div class="s rv"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 19V6M3 13h18v6M21 13a4 4 0 0 0-4-4h-7v4"/><circle cx="7" cy="10" r="1.8"/></svg></i><span>Hotéis e flats</span></div>
+ <div class="s rv"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-5 9 5zM5 9v9M9.5 9v9M14.5 9v9M19 9v9M3 21h18"/></svg></i><span>Bancos</span></div>
+ <div class="s rv"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 7v10M17.5 7v10M3.5 9.5v5M20.5 9.5v5M6.5 12h11"/></svg></i><span>Clubes e academias</span></div>
+ <div class="s rv"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3v8a2 2 0 0 0 2 2v8M5 3v5M9 3v5M17 21V3c-2.5 1.5-3 5-3 9h3"/></svg></i><span>Restaurantes</span></div>
+ <div class="s rv"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16v3a2 2 0 0 0 0 4v3H4v-3a2 2 0 0 0 0-4z"/><path d="M12 9.5l.9 1.8 2 .3-1.5 1.4.4 2-1.8-1-1.8 1 .4-2-1.5-1.4 2-.3z"/></svg></i><span>Eventos</span></div>
+ <div class="s rv"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7M5 9.5V20h14V9.5"/><path d="M10 20v-5h4v5"/></svg></i><span>Empreendimentos imobiliários</span></div>
+</div></section>
 
 <section class="about band" id="empresa">
  <div class="wrap">
@@ -249,17 +278,17 @@ table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-bl
    <h2>Uma operação madura, construída em quase três décadas.</h2>
    <p class="lead">A Ora Park entrou no mercado em 1995 com uma proposta clara: oferecer soluções de estacionamento personalizadas, com foco em segurança e atendimento. Hoje operamos 25 unidades na cidade de São Paulo, todas seguradas e com monitoramento constante por câmeras, e atendemos cerca de 150 mil veículos por mês.</p>
    <p class="lead">Investimos em equipe treinada, equipamentos modernos e gestão transparente. É essa combinação que explica a fidelidade dos nossos clientes e o crescimento contínuo da nossa participação no mercado.</p>
-   <div class="time">
+  </div>
+  <div class="mvv">
+   <article><span class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1" fill="currentColor"/></svg></span><h3>Missão</h3><p>Superar as expectativas dos nossos clientes com qualidade, eficiência, responsabilidade e segurança, sempre em busca do aperfeiçoamento.</p></article>
+   <article><span class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.5s-8-4.6-8-10.4A4.4 4.4 0 0 1 12 7.6a4.4 4.4 0 0 1 8 2.5c0 5.8-8 10.4-8 10.4z"/></svg></span><h3>Compromisso</h3><p>O bem-estar e a satisfação do cliente vêm primeiro. Cada colaborador é treinado para atender com atenção, cordialidade e cuidado com o patrimônio.</p></article>
+   <article><span class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.6-3.4 8-8 9-4.6-1-8-4.4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></span><h3>Valores</h3><p>Ética, transparência, confiança, responsabilidade social e respeito ao meio ambiente fazem parte da cultura da empresa desde a sua criação.</p></article>
+  </div>
+  <div class="time">
     <div><b>1995</b><span>Fundação, com serviços personalizados de estacionamento e valet.</span></div>
     <div><b>1997</b><span>Associação a institutos de responsabilidade social.</span></div>
     <div><b>Hoje</b><span>25 unidades e operações em diversos segmentos.</span></div>
    </div>
-  </div>
-  <div class="mvv rv">
-   <article><h3>Missão</h3><p>Superar as expectativas dos nossos clientes com qualidade, eficiência, responsabilidade e segurança, sempre em busca do aperfeiçoamento.</p></article>
-   <article><h3>Compromisso</h3><p>O bem-estar e a satisfação do cliente vêm primeiro. Cada colaborador é treinado para atender com atenção, cordialidade e cuidado com o patrimônio.</p></article>
-   <article><h3>Valores</h3><p>Ética, transparência, confiança, responsabilidade social e respeito ao meio ambiente fazem parte da cultura da empresa desde a sua criação.</p></article>
-  </div>
  </div>
 </section>
 
@@ -272,9 +301,52 @@ table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-bl
 
 <section class="valet band" id="valet">
  <div class="wrap">
-  <div class="photo rv"><img src="img/valet.jpg" alt="Manobrista da Ora Park entregando a chave do carro a uma cliente na porta de um restaurante" loading="lazy"><small>Imagem ilustrativa</small></div>
+  <div class="illu rv"><svg viewBox="0 0 700 500" role="img" aria-label="Ilustração: carro chegando ao balcão de valet, com chave e sinalização de estacionamento">
+<defs>
+<linearGradient id="vg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#123A66"/><stop offset="1" stop-color="#0B2545"/></linearGradient>
+<linearGradient id="cb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5BC0F5"/><stop offset="1" stop-color="#2AA3E6"/></linearGradient>
+</defs>
+<rect width="700" height="500" fill="url(#vg)"/>
+<g fill="#ffffff" opacity=".07"><rect x="40" y="70" width="150" height="270" rx="6"/><rect x="210" y="120" width="120" height="220" rx="6"/><rect x="520" y="40" width="140" height="300" rx="6"/></g>
+<g fill="#7CC6F0" opacity=".22">
+<rect x="62" y="95" width="22" height="16" rx="2"/><rect x="102" y="95" width="22" height="16" rx="2"/><rect x="142" y="95" width="22" height="16" rx="2"/><rect x="62" y="130" width="22" height="16" rx="2"/><rect x="142" y="130" width="22" height="16" rx="2"/><rect x="102" y="165" width="22" height="16" rx="2"/><rect x="62" y="200" width="22" height="16" rx="2"/><rect x="142" y="200" width="22" height="16" rx="2"/>
+<rect x="230" y="145" width="20" height="14" rx="2"/><rect x="268" y="145" width="20" height="14" rx="2"/><rect x="230" y="180" width="20" height="14" rx="2"/><rect x="290" y="215" width="20" height="14" rx="2"/>
+<rect x="545" y="65" width="22" height="16" rx="2"/><rect x="585" y="65" width="22" height="16" rx="2"/><rect x="625" y="65" width="22" height="16" rx="2"/><rect x="545" y="100" width="22" height="16" rx="2"/><rect x="625" y="135" width="22" height="16" rx="2"/><rect x="585" y="170" width="22" height="16" rx="2"/></g>
+<!-- P sign -->
+<g transform="translate(372 70)"><rect x="18" y="58" width="8" height="210" fill="#2E5480"/><rect width="44" height="60" rx="9" fill="#2AA3E6"/><path d="M14 46V14h10a9 9 0 0 1 0 18H14" fill="none" stroke="#fff" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/></g>
+<!-- key -->
+<g transform="translate(520 118) rotate(-18)"><circle cx="0" cy="0" r="30" fill="none" stroke="#fff" stroke-width="10"/><path d="M28 0h90M98 0v20M114 0v14" stroke="#fff" stroke-width="10" stroke-linecap="round"/><path d="M-22 18l-30 40" stroke="#7CC6F0" stroke-width="3"/><rect x="-80" y="52" width="52" height="34" rx="6" transform="rotate(14 -54 69)" fill="#7CC6F0"/><text x="-66" y="76" transform="rotate(14 -54 69)" font-family="Inter,sans-serif" font-weight="800" font-size="15" fill="#0B2545">042</text></g>
+<!-- ground -->
+<rect y="372" width="700" height="128" fill="#08203D"/>
+<g fill="#2AA3E6"><path d="M40 440h70l-24 26H16z"/><path d="M170 440h70l-24 26h-70z"/><path d="M300 440h70l-24 26h-70z"/><path d="M430 440h70l-24 26h-70z"/><path d="M560 440h70l-24 26h-70z"/></g>
+<path d="M0 372h700" stroke="#2AA3E6" stroke-width="3" opacity=".5"/>
+<!-- car -->
+<g transform="translate(70 238)">
+<ellipse cx="190" cy="140" rx="200" ry="10" fill="#000" opacity=".3"/>
+<path d="M18 118c-8 0-12-6-12-14V88c0-14 8-22 22-24l58-8 48-34c10-7 20-10 32-10h104c14 0 24 4 34 12l40 32 44 8c16 3 24 12 24 28v12c0 8-6 14-14 14z" fill="url(#cb)"/>
+<path d="M150 24h44v38h-96z" fill="#BFE6FB"/><path d="M206 24h50c8 0 14 2 20 7l32 31H206z" fill="#BFE6FB"/>
+<path d="M200 24v94" stroke="#1786C6" stroke-width="3"/><path d="M110 74h300" stroke="#1786C6" stroke-width="2" opacity=".6"/>
+<rect x="232" y="82" width="22" height="5" rx="2.5" fill="#0B2545"/><rect x="140" y="82" width="22" height="5" rx="2.5" fill="#0B2545"/>
+<path d="M394 72h14v14h-12z" fill="#fff"/><path d="M8 80h12v16H6z" fill="#E3242B"/>
+<g><circle cx="96" cy="120" r="30" fill="#0B2545"/><circle cx="96" cy="120" r="14" fill="#DCEFFB"/><circle cx="96" cy="120" r="5" fill="#0B2545"/></g>
+<g><circle cx="330" cy="120" r="30" fill="#0B2545"/><circle cx="330" cy="120" r="14" fill="#DCEFFB"/><circle cx="330" cy="120" r="5" fill="#0B2545"/></g>
+</g>
+<!-- motion lines -->
+<g stroke="#7CC6F0" stroke-width="5" stroke-linecap="round" opacity=".7"><path d="M20 300h34M10 324h52M28 348h26"/></g>
+<!-- valet stand -->
+<g transform="translate(540 238)">
+<rect x="0" y="40" width="110" height="98" rx="10" fill="#fff"/><rect x="0" y="40" width="110" height="26" rx="10" fill="#2AA3E6"/><rect x="0" y="56" width="110" height="10" fill="#2AA3E6"/>
+<text x="55" y="105" text-anchor="middle" font-family="Archivo,Inter,sans-serif" font-style="italic" font-weight="800" font-size="22" fill="#0B2545">VALET</text>
+<path d="M18 118h74" stroke="#2AA3E6" stroke-width="4" stroke-linecap="round"/>
+<rect x="-10" y="28" width="130" height="14" rx="5" fill="#13335C"/>
+<g transform="translate(30 -6)"><rect width="50" height="32" rx="5" fill="#13335C"/><circle cx="14" cy="12" r="4" fill="#7CC6F0"/><circle cx="25" cy="12" r="4" fill="#7CC6F0"/><circle cx="36" cy="12" r="4" fill="#fff"/><circle cx="14" cy="23" r="4" fill="#fff"/><circle cx="25" cy="23" r="4" fill="#7CC6F0"/><circle cx="36" cy="23" r="4" fill="#7CC6F0"/></g>
+</g>
+<!-- check badge -->
+<g transform="translate(250 120)"><circle r="34" fill="#2AA3E6"/><path d="M-14 1l9 9 19-20" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>
+</div>
   <div class="rv">
-   <p class="kick" style="color:var(--yel)">Valet service</p>
+   <p class="kick">Valet service</p>
    <h2>A primeira e a última impressão do seu cliente.</h2>
    <p class="lead">Recepção, guarda e entrega de veículos com rapidez, cordialidade e segurança. Atendemos restaurantes, hotéis, clínicas, casas noturnas, academias, feiras e eventos, com contratação fixa ou pontual.</p>
    <ul class="chk">
@@ -303,17 +375,6 @@ table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-bl
    <article class="rv"><b>Segurança</b><h3>Patrimônio protegido</h3><p>Seguro de responsabilidade civil garagista contra roubo, incêndio e colisão, e monitoramento por câmeras em todas as unidades.</p></article>
    <article class="rv"><b>Gestão e controle</b><h3>Transparência nos números</h3><p>Software de gestão, tickets com código de barras e relatórios de movimento para acompanhamento e auditoria pelo contratante.</p></article>
   </div>
-  <div class="docs rv">
-   <div><h3 style="font-size:26px">Documentação para habilitação</h3><p class="lead" style="margin-bottom:0">Reunimos a documentação exigida em editais e processos de compra. Solicite o caderno técnico completo pelo formulário de contato.</p></div>
-   <ul>
-    <li>CNPJ e contrato social<br><span class="tbd">a confirmar</span></li>
-    <li>Certidões negativas de débitos<br><span class="tbd">a confirmar</span></li>
-    <li>Atestados de capacidade técnica<br><span class="tbd">a confirmar</span></li>
-    <li>Apólices de seguro garagista<br><span class="tbd">a confirmar</span></li>
-    <li>Alvarás e CADAN das unidades<br><span class="tbd">a confirmar</span></li>
-    <li>Programa de treinamento da equipe<br><span class="tbd">a confirmar</span></li>
-   </ul>
-  </div>
  </div>
 </section>
 
@@ -322,11 +383,11 @@ table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-bl
   <p class="kick rv">Como trabalhamos</p>
   <h2 class="rv">Cada estacionamento e cada público, estudados de forma personalizada.</h2>
   <ol class="steps">
-   <li class="rv"><h3>Diagnóstico</h3><p>Visita técnica, estudo do fluxo de veículos, dos acessos e do perfil do público.</p></li>
-   <li class="rv"><h3>Projeto</h3><p>Dimensionamento da equipe, layout, sinalização, equipamentos e modelo de contratação.</p></li>
-   <li class="rv"><h3>Implantação</h3><p>Montagem da estrutura, documentação legal, seguros, uniformes e treinamento da equipe.</p></li>
-   <li class="rv"><h3>Operação</h3><p>Atendimento diário com supervisão periódica, monitoramento e controle de receitas e despesas.</p></li>
-   <li class="rv"><h3>Relatórios</h3><p>Prestação de contas, indicadores de movimento e melhoria contínua da operação.</p></li>
+   <li class="rv"><span class="sti"><svg viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="27" cy="27" r="13"/><path d="M37 37l11 11"/><path d="M21 27h12M27 21v12" opacity=".55"/></svg></span><h3>Diagnóstico</h3><p>Visita técnica, estudo do fluxo de veículos, dos acessos e do perfil do público.</p></li>
+   <li class="rv"><span class="sti"><svg viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="11" width="38" height="30" rx="3"/><path d="M9 21h38M19 21v20M27 29h12M27 35h8"/><path d="M20 49h16" /></svg></span><h3>Projeto</h3><p>Dimensionamento da equipe, layout, sinalização, equipamentos e modelo de contratação.</p></li>
+   <li class="rv"><span class="sti"><svg viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 46l18-18M34 14a8 8 0 0 0 10 10l-6 6-10-10z"/><path d="M12 44l4 4"/><rect x="34" y="36" width="12" height="12" rx="2"/></svg></span><h3>Implantação</h3><p>Montagem da estrutura, documentação legal, seguros, uniformes e treinamento da equipe.</p></li>
+   <li class="rv"><span class="sti"><svg viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 36l4-11a4 4 0 0 1 4-3h20a4 4 0 0 1 4 3l4 11v8H10z"/><path d="M10 36h36"/><circle cx="18" cy="42" r="3"/><circle cx="38" cy="42" r="3"/><path d="M22 16h12"/></svg></span><h3>Operação</h3><p>Atendimento diário com supervisão periódica, monitoramento e controle de receitas e despesas.</p></li>
+   <li class="rv"><span class="sti"><svg viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 46h36M16 40V28M24 40V20M32 40V30M40 40V14"/><path d="M15 22l9-8 8 8 9-10" opacity=".55"/></svg></span><h3>Relatórios</h3><p>Prestação de contas, indicadores de movimento e melhoria contínua da operação.</p></li>
   </ol>
  </div>
 </section>
@@ -351,9 +412,9 @@ table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-bl
 
 <section class="team band" id="equipe">
  <div class="wrap">
-  <div class="photo rv" style="aspect-ratio:4/3"><img src="img/equipe.jpg" alt="Equipe Ora Park uniformizada" loading="lazy" style="object-position:50% 30%"><small>Imagem ilustrativa</small></div>
+  <div class="photo rv" style="aspect-ratio:4/3"><img src="img/estacionamento-2.jpg" alt="Entrada de estacionamento com cancela automática e sinalização" loading="lazy"><small>Imagem ilustrativa</small></div>
   <div class="rv">
-   <p class="kick" style="color:#fff">Equipe</p>
+   <p class="kick" style="color:#7CC6F0">Equipe</p>
    <h2>Gente treinada faz toda a diferença.</h2>
    <p class="lead">Nossa equipe é altamente qualificada e passa por treinamento constante para atender ao padrão de qualidade exigido por clientes e órgãos reguladores.</p>
    <ul class="tlist">
@@ -395,7 +456,7 @@ table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-bl
 </section>
 
 <section class="jobs band" id="trabalhe" style="padding-block:0 clamp(56px,7vw,112px)">
- <div class="wrap"><div><p class="kick" style="color:var(--yel)">Trabalhe conosco</p><h2>Faça parte do time Ora Park.</h2><p class="lead">Estamos sempre em busca de novos talentos. Cadastre seu currículo para vagas imediatas ou futuras.</p></div><a class="btn b-red" href="#contato" data-assunto="Trabalhe conosco">Enviar currículo</a></div>
+ <div class="wrap"><div><p class="kick" style="color:#7CC6F0">Trabalhe conosco</p><h2>Faça parte do time Ora Park.</h2><p class="lead">Estamos sempre em busca de novos talentos. Cadastre seu currículo para vagas imediatas ou futuras.</p></div><a class="btn b-red" href="#contato" data-assunto="Trabalhe conosco">Enviar currículo</a></div>
 </section>
 
 <section class="ct band" id="contato" style="padding-top:0">
@@ -480,7 +541,7 @@ const S=[
 ];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const ico=k=>`<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${I[k]}</svg>`;
-document.getElementById('svcs').innerHTML=S.map(s=>`<article class="sv rv"><div class="ico">${ico(s.i)}</div><h3>${esc(s.t)}</h3><p>${esc(s.d)}</p><details><summary>O que está incluso</summary><ul>${s.l.map(x=>`<li>${esc(x).replace('a confirmar','<span class="tbd">a confirmar</span>')}</li>`).join('')}</ul></details></article>`).join('')+`<article class="sv rv" style="background:var(--blk);color:#fff;border-color:var(--blk)"><div class="ico" style="background:var(--yel);color:#141414">${ico('chart')}</div><h3>Projeto sob medida</h3><p style="color:#C3CBD5">Não encontrou o que precisa? Estudamos o seu espaço e o seu público e montamos uma solução personalizada.</p><a class="btn b-red" href="#contato" style="margin-top:auto;align-self:start">Falar com um consultor</a></article>`;
+document.getElementById('svcs').innerHTML=S.map(s=>`<article class="sv rv"><div class="ico">${ico(s.i)}</div><h3>${esc(s.t)}</h3><p>${esc(s.d)}</p><details><summary>O que está incluso</summary><ul>${s.l.map(x=>`<li>${esc(x).replace('a confirmar','<span class="tbd">a confirmar</span>')}</li>`).join('')}</ul></details></article>`).join('')+`<article class="sv rv" style="background:var(--navy);color:#fff;border-color:var(--navy)"><div class="ico" style="background:var(--blue);color:#fff">${ico('chart')}</div><h3>Projeto sob medida</h3><p style="color:#C4D2E0">Não encontrou o que precisa? Estudamos o seu espaço e o seu público e montamos uma solução personalizada.</p><a class="btn b-red" href="#contato" style="margin-top:auto;align-self:start">Falar com um consultor</a></article>`;
 /* menu */
 const bg=document.getElementById('burger'),mn=document.getElementById('menu');
 bg.addEventListener('click',()=>{const o=mn.classList.toggle('open');bg.setAttribute('aria-expanded',o)});
@@ -490,10 +551,10 @@ const sel=document.getElementById('assunto');
 document.addEventListener('click',e=>{const a=e.target.closest('[data-assunto]');if(!a)return;for(const o of sel.options)if(o.text===a.dataset.assunto)sel.value=o.text});
 /* reveal */
 const ob=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');ob.unobserve(x.target)}}),{rootMargin:'0px 0px -8% 0px'});
-document.querySelectorAll('.rv').forEach(el=>ob.observe(el));
+document.querySelectorAll('.rv,.time,.mvv').forEach(el=>ob.observe(el));
 /* map pins */
 const P=[[90,90],[150,170],[210,130],[260,200],[320,150],[380,100],[430,180],[180,260],[250,300],[340,270],[410,320],[120,330],[470,250],[300,60],[200,60]];
-document.getElementById('mapsvg').insertAdjacentHTML('beforeend',P.map(([x,y],i)=>`<g transform="translate(${x},${y})"><path d="M0 0 C-12 -14 -14 -20 -14 -26 a14 14 0 0 1 28 0 c0 6 -2 12 -14 26z" fill="${i%4?'#1E8FD0':'#E3242B'}"/><circle cy="-26" r="5" fill="#fff"/></g>`).join(''));
+document.getElementById('mapsvg').insertAdjacentHTML('beforeend',P.map(([x,y],i)=>`<g transform="translate(${x},${y})"><path d="M0 0 C-12 -14 -14 -20 -14 -26 a14 14 0 0 1 28 0 c0 6 -2 12 -14 26z" fill="${i%5?'#0B2545':'#E3242B'}"/><circle cy="-26" r="5" fill="#fff"/></g>`).join(''));
 /* search */
 document.getElementById('busca').addEventListener('submit',e=>{e.preventDefault();const v=document.getElementById('bairro').value.trim(),m=document.getElementById('bmsg');m.textContent='';if(!v){m.textContent='Digite um bairro para buscar.';return}const s=document.createElement('span');s.className='tbd';s.textContent='lista de unidades a confirmar';m.append(`Busca por “${v}”: no site final, aqui aparecem as unidades mais próximas. `,s)});
 /* form */
